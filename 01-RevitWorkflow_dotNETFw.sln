@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitWorkflow_dotNETFw", "RevitWorkflow\RevitWorkflow_dotNETFw.csproj", "{B2766449-D24E-4787-A8B9-D0ADFE626048}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		2018|Any CPU = 2018|Any CPU
+		2019|Any CPU = 2019|Any CPU
+		2020|Any CPU = 2020|Any CPU
+		2021|Any CPU = 2021|Any CPU
+		2022|Any CPU = 2022|Any CPU
+		2023|Any CPU = 2023|Any CPU
+		2024|Any CPU = 2024|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2018|Any CPU.ActiveCfg = 2018|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2018|Any CPU.Build.0 = 2018|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2019|Any CPU.ActiveCfg = 2019|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2019|Any CPU.Build.0 = 2019|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2020|Any CPU.ActiveCfg = 2020|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2020|Any CPU.Build.0 = 2020|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2021|Any CPU.ActiveCfg = 2021|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2021|Any CPU.Build.0 = 2021|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2022|Any CPU.ActiveCfg = 2022|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2022|Any CPU.Build.0 = 2022|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2023|Any CPU.ActiveCfg = 2023|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2023|Any CPU.Build.0 = 2023|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2024|Any CPU.ActiveCfg = 2024|Any CPU
+		{B2766449-D24E-4787-A8B9-D0ADFE626048}.2024|Any CPU.Build.0 = 2024|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

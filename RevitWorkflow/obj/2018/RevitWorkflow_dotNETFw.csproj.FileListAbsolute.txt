@@ -1,0 +1,5 @@
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\RevitWorkflow_Sln\RevitWorkflow\obj\2018\RevitWorkflow_dotNETFw.csproj.AssemblyReference.cache
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\RevitWorkflow_Sln\RevitWorkflow\obj\2018\RevitWorkflow_dotNETFw.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\RevitWorkflow_Sln\RevitWorkflow\obj\2018\RevitWorkflow_dotNETFw.AssemblyInfoInputs.cache
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\RevitWorkflow_Sln\RevitWorkflow\obj\2018\RevitWorkflow_dotNETFw.AssemblyInfo.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\RevitWorkflow_Sln\RevitWorkflow\obj\2018\RevitWorkflow_dotNETFw.csproj.CoreCompileInputs.cache

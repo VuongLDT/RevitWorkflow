@@ -1,0 +1,90 @@
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD_dotNETFw.csproj.AssemblyReference.cache
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\ButtonStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\ButtonStyleIcon.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\Canvas.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\CheckBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\ComboBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\DataGridStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\ProgressBarStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\RadiobuttonStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\Styles.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\TextBlockStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\TextBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\WrapPanelStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\CheckBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\ComboBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\DataGridStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\GroupBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\PasswordBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\ProgressBarStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\RadioButtonStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\SolidColorBrushStyles.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\TextBlockStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\TextBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\TreeViewStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_DevExpress\_Styles.DevExpress.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\ButtonStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\CheckBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\ComboBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\DataGrid.DataGridCellStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\DataGrid.DataGridColumnHeaderStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\DataGrid.DataGridRowStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\DataGrid.DataGridStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\GridViewColumnHeader.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\GroupBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\ListViewItemStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\ListViewStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\PasswordBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\ProgressBarStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\RadioButtonStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\TabControlStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\TabItemStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\TextBlockStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\TextBoxStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\TreeViewItemStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\TreeViewStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\WindowStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\_00.Styles.MahApps.Metro.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\_Gen.DimensionStyles.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource_MahAppsMetro\_Gen.SolidColorBrushStyles.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\ModelFromAutoCAD_Group\ColumnFromAutoCAD\ColumnFromCAD_Window.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\ModelFromAutoCAD_Group\FloorFromAutoCAD\FloorFromCAD_Window.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\ModelFromAutoCAD_Group\GenericModelFromAutoCAD\GenericModelsFromCAD_Window.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF - EventHandler\EventHandlerWPF_ViewWindow.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF DataGrid\MvvmWPFDataGrid_ViewWindow.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF DataGrid\MvvmWPFDataGrid_ViewWindow_Testing.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF Misc\MvvmWPFMisc_ViewWindow.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Origin\WIP_Window.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneratedInternalTypeHelper.g.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD.2019_MarkupCompile.cache
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD.2019_MarkupCompile.lref
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\GeneralRnD.2019.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\GeneralRnD.2019.pdb
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\CommonServiceLocator.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\ControlzEx.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\EPPlus.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\MahApps.Metro.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\Microsoft.Xaml.Behaviors.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\GalaSoft.MvvmLight.Extras.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\GalaSoft.MvvmLight.Platform.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\GalaSoft.MvvmLight.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\System.Windows.Interactivity.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\Newtonsoft.Json.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\bin\Debug_dotNETFw\de\MahApps.Metro.resources.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\ModelFromAutoCAD_Group\ColumnFromAutoCAD\ColumnFromCAD_Window.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\ModelFromAutoCAD_Group\FloorFromAutoCAD\FloorFromCAD_Window.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\ModelFromAutoCAD_Group\GenericModelFromAutoCAD\GenericModelsFromCAD_Window.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF - EventHandler\EventHandlerWPF_ViewWindow.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF DataGrid\MvvmWPFDataGrid_ViewWindow.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF DataGrid\MvvmWPFDataGrid_ViewWindow_Testing.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Mvvm WPF Sample\Z_Mvvm WPF Misc\MvvmWPFMisc_ViewWindow.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\Z_Origin\WIP_Window.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\_Lib\VSolutionWPF\MyResource\TreeViewStyle.baml
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD.2019.g.resources
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD_dotNETFw.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD_dotNETFw.AssemblyInfoInputs.cache
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD_dotNETFw.AssemblyInfo.cs
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD_dotNETFw.csproj.CoreCompileInputs.cache
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralR.5A8F231C.Up2Date
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD.2019.dll
+D:\OneDrive\07-Data_Public\04-Data_Revit\01-Revit API\01-Solution\General RnD_Sln\GeneralRnD\obj\2019\GeneralRnD.2019.pdb

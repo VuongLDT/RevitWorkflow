@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|d:\\onedrive\\07-data_public\\04-data_revit\\01-revit api\\01-solution\\general rnd_sln\\generalrnd\\revitworkflowtool\\nodes_selection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|solutionrelative:generalrnd\\revitworkflowtool\\nodes_selection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|d:\\onedrive\\07-data_public\\04-data_revit\\01-revit api\\01-solution\\general rnd_sln\\generalrnd\\revitworkflowtool\\nodes_string.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|solutionrelative:generalrnd\\revitworkflowtool\\nodes_string.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|d:\\onedrive\\07-data_public\\04-data_revit\\01-revit api\\01-solution\\general rnd_sln\\generalrnd\\revitworkflowtool\\events_workflowexternalevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|solutionrelative:generalrnd\\revitworkflowtool\\events_workflowexternalevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|d:\\onedrive\\07-data_public\\04-data_revit\\01-revit api\\01-solution\\general rnd_sln\\generalrnd\\revitworkflowtool\\engine_noderegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|solutionrelative:generalrnd\\revitworkflowtool\\engine_noderegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|d:\\onedrive\\07-data_public\\04-data_revit\\01-revit api\\01-solution\\general rnd_sln\\generalrnd\\revitworkflowtool\\nodes_utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|solutionrelative:generalrnd\\revitworkflowtool\\nodes_utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|d:\\onedrive\\07-data_public\\04-data_revit\\01-revit api\\01-solution\\general rnd_sln\\generalrnd\\testing_cmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2766449-D24E-4787-A8B9-D0ADFE626048}|GeneralRnD\\GeneralRnD_dotNETFw.csproj|solutionrelative:generalrnd\\testing_cmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Nodes_Selection.cs",
+              "DocumentMoniker": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Nodes_Selection.cs",
+              "RelativeDocumentMoniker": "GeneralRnD\\RevitWorkflowTool\\Nodes_Selection.cs",
+              "ToolTip": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Nodes_Selection.cs",
+              "RelativeToolTip": "GeneralRnD\\RevitWorkflowTool\\Nodes_Selection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:00:07.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nodes_String.cs",
+              "DocumentMoniker": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Nodes_String.cs",
+              "RelativeDocumentMoniker": "GeneralRnD\\RevitWorkflowTool\\Nodes_String.cs",
+              "ToolTip": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Nodes_String.cs",
+              "RelativeToolTip": "GeneralRnD\\RevitWorkflowTool\\Nodes_String.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAswGYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:55:11.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Events_WorkflowExternalEvent.cs",
+              "DocumentMoniker": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Events_WorkflowExternalEvent.cs",
+              "RelativeDocumentMoniker": "GeneralRnD\\RevitWorkflowTool\\Events_WorkflowExternalEvent.cs",
+              "ToolTip": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Events_WorkflowExternalEvent.cs",
+              "RelativeToolTip": "GeneralRnD\\RevitWorkflowTool\\Events_WorkflowExternalEvent.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:52:22.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Nodes_Utility.cs",
+              "DocumentMoniker": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Nodes_Utility.cs",
+              "RelativeDocumentMoniker": "GeneralRnD\\RevitWorkflowTool\\Nodes_Utility.cs",
+              "ToolTip": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Nodes_Utility.cs",
+              "RelativeToolTip": "GeneralRnD\\RevitWorkflowTool\\Nodes_Utility.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAQwLkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:45:18.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Engine_NodeRegistry.cs",
+              "DocumentMoniker": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Engine_NodeRegistry.cs",
+              "RelativeDocumentMoniker": "GeneralRnD\\RevitWorkflowTool\\Engine_NodeRegistry.cs",
+              "ToolTip": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\RevitWorkflowTool\\Engine_NodeRegistry.cs",
+              "RelativeToolTip": "GeneralRnD\\RevitWorkflowTool\\Engine_NodeRegistry.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAYwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:34:20.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TESTING_Cmd.cs",
+              "DocumentMoniker": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\TESTING_Cmd.cs",
+              "RelativeDocumentMoniker": "GeneralRnD\\TESTING_Cmd.cs",
+              "ToolTip": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\General RnD_Sln\\GeneralRnD\\TESTING_Cmd.cs",
+              "RelativeToolTip": "GeneralRnD\\TESTING_Cmd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:35:58.883Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "XufULTcAaGQ=",
+  "success": true,
+  "projectFilePath": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\RevitWorkflow_Sln\\RevitWorkflow\\RevitWorkflow_dotNETFw.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\commonservicelocator\\2.0.2\\commonservicelocator.2.0.2.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\controlzex\\4.4.0\\controlzex.4.4.0.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\epplus\\4.5.3.3\\epplus.4.5.3.3.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\mahapps.metro\\2.4.10\\mahapps.metro.2.4.10.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.135\\microsoft.xaml.behaviors.wpf.1.1.135.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\mvvmlight\\5.4.1.1\\mvvmlight.5.4.1.1.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\mvvmlightlibs\\5.4.1.1\\mvvmlightlibs.5.4.1.1.nupkg.sha512",
+    "C:\\Users\\VuongLDT\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

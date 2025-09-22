@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\RevitWorkflow_Sln\\RevitWorkflow\\RevitWorkflow_dotNETFw.csproj": {}
+  },
+  "projects": {
+    "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\RevitWorkflow_Sln\\RevitWorkflow\\RevitWorkflow_dotNETFw.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\RevitWorkflow_Sln\\RevitWorkflow\\RevitWorkflow_dotNETFw.csproj",
+        "projectName": "GeneralRnD.2022",
+        "projectPath": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\RevitWorkflow_Sln\\RevitWorkflow\\RevitWorkflow_dotNETFw.csproj",
+        "packagesPath": "C:\\Users\\VuongLDT\\.nuget\\packages\\",
+        "outputPath": "D:\\OneDrive\\07-Data_Public\\04-Data_Revit\\01-Revit API\\01-Solution\\RevitWorkflow_Sln\\RevitWorkflow\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\VuongLDT\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "EPPlus": {
+              "target": "Package",
+              "version": "[4.5.3.3, )"
+            },
+            "MahApps.Metro": {
+              "target": "Package",
+              "version": "[2.4.10, )"
+            },
+            "Microsoft.Xaml.Behaviors.Wpf": {
+              "target": "Package",
+              "version": "[1.1.135, )"
+            },
+            "MvvmLight": {
+              "target": "Package",
+              "version": "[5.4.1.1, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
